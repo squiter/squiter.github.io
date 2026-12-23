@@ -114,6 +114,56 @@
       ],
     },
     {
+      id: 'feitin',
+      title: 'Feitin',
+      accent: '#b362ff',
+      categories: ['apps'],
+      language: 'Go',
+      windowLabel: 'Self-hosted · PWA',
+      stageType: 'window',
+      repo: 'https://github.com/squiter/feitin',
+      tags: ['Self-hosted', 'SQLite', 'Offline-first', 'PWA'],
+      description: {
+        en: 'Self-hosted, offline-first task manager built with Go, SQLite, and PWA — featuring shared household lists, natural-language quick add, and Web Push reminders.',
+        pt: 'Gerenciador de tarefas self-hosted e offline-first feito com Go, SQLite e PWA — com listas compartilhadas, adição rápida em linguagem natural e lembretes via Web Push.',
+      },
+      images: [
+        {
+          src: 'assets/projects/feitin-desktop-dark.png',
+          alt: {
+            en: 'Feitin desktop dark theme (Lavanda) showing Today view and natural-language Quick Add',
+            pt: 'Feitin no tema escuro Lavanda exibindo a visão Hoje e adição rápida em linguagem natural',
+          },
+          caption: {
+            en: 'Lavanda (dark) — Today view & natural-language Quick Add',
+            pt: 'Lavanda (escuro) — Visão Hoje e adição rápida em linguagem natural',
+          },
+        },
+        {
+          src: 'assets/projects/feitin-desktop-light.png',
+          alt: {
+            en: 'Feitin desktop light theme (Ametista) showing shared grocery list and collapsible sections',
+            pt: 'Feitin no tema claro Ametista exibindo lista compartilhada de mercado e seções recolhíveis',
+          },
+          caption: {
+            en: 'Ametista (light) — Shared lists & collapsible sections',
+            pt: 'Ametista (claro) — Listas compartilhadas e seções recolhíveis',
+          },
+        },
+        {
+          src: 'assets/projects/feitin-mobile-pwa.png',
+          alt: {
+            en: 'Feitin installable mobile PWA interface on iOS',
+            pt: 'Interface mobile do PWA instalável do Feitin no iOS',
+          },
+          caption: {
+            en: 'Installable iOS / mobile PWA',
+            pt: 'PWA instalável para iOS e mobile',
+          },
+        },
+      ],
+    },
+    {
       id: 'cante',
       title: 'Cante',
       accent: '#2dd4bf',
@@ -217,34 +267,6 @@
           caption: {
             en: 'Bounded custom review session picker',
             pt: 'Seletor de sessão de revisão limitada',
-          },
-        },
-      ],
-    },
-    {
-      id: 'pegarr',
-      title: 'Pegarr',
-      accent: '#38bdf8',
-      categories: ['apps', 'cli'],
-      language: 'TypeScript',
-      windowLabel: 'Docker · Self-hosted',
-      stageType: 'window',
-      repo: 'https://github.com/squiter/pegarr',
-      tags: ['Sonarr', 'Radarr', 'Bazarr', 'Subtitles'],
-      description: {
-        en: 'Self-hosted companion for Sonarr, Radarr, and Bazarr that checks subtitle availability and confidence before adding or grabbing a release.',
-        pt: 'Companion self-hosted para Sonarr, Radarr e Bazarr que verifica disponibilidade e confiança de legendas antes de adicionar ou baixar uma release.',
-      },
-      images: [
-        {
-          src: 'assets/projects/pegarr-preview.svg',
-          alt: {
-            en: 'Pegarr release candidates view showing subtitle confidence badges for Sonarr and Radarr',
-            pt: 'Visão de releases do Pegarr exibindo níveis de confiança de legendas para Sonarr e Radarr',
-          },
-          caption: {
-            en: 'Subtitle-aware release comparison (Confirmed, Likely, Possible, Unknown)',
-            pt: 'Comparação de releases com evidência de legendas (Confirmed, Likely, Possible, Unknown)',
           },
         },
       ],
